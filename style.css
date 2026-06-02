@@ -1,0 +1,234 @@
+body{
+    background-color: white;
+    border-radius: 150px;
+    margin: auto;
+    display: block;
+    margin-top: -30px;
+}
+.head {
+    margin-top: 50px;
+    background: linear-gradient(to right, #922121, #d2691e);
+}
+.logo {
+    border-radius: 100px;
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+.alpha {
+    border: 2px brown;
+    width: 300px;
+    height: 300px;
+    border-radius: 150px;
+    margin: 50px;
+    background: linear-gradient(to right, #d2691e, #ffff);
+    opacity: 0.2;
+    animation: movebox 3s infinite alternate-reverse;
+}
+
+@keyframes movebox {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(0);
+    }
+}
+ 
+        table, tr, th, td{
+            border: 2px solid brown;
+            border-collapse: collapse;
+            padding: 10px;
+            align-items: center;
+        }
+
+h1{
+    color: orangered;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 60px;
+    
+}
+
+
+.wel {
+border: 2px brown;
+border-radius: 20px;padding-left: 50px;
+bqackground: linear-gradient(to right, #a08591, #e4852d);
+margin-left: 50px;
+margin-right: 50px;
+padding-top: 20px;
+padding-bottom: 20px;
+}
+.info{
+    text-align: right;
+    border: 2px brown;
+    padding: 10px;
+    margin-top: 10px;
+    border-right: none;
+    border-left: none;
+    background: linear-gradient(to right, #d2691e, #ffff);
+    width: 1320px;
+}
+.info :link{
+    color: #b22222;
+}
+.info a{
+    text-decoration: none;
+    color: #d2691e;
+}
+.info :hover{
+    color: orangered;
+}
+
+
+
+ .parent {
+           
+            margin-top: 50px;
+            margin-right: 50px;
+            float: right;
+
+        }
+        .a {
+            border: 2px brown;
+            border-radius: 30px;
+            padding: 50px;
+            display: inline-block;
+            width: 200px;
+            margin: 100px;
+            background: linear-gradient(to left, #d2691e, #ffff);
+        }
+
+        img {
+            height: 100px;
+            width: 200px;
+        }
+    .d {
+        color:#b22222 ;
+    }
+    table {
+        color: rgb(9, 14, 14);
+    }
+    ul {
+        color: brown;
+    }
+    .greet {
+        color: brown;
+        font-style: italic;
+        font-size: 30px;
+        animation: box 6s steps(30) forwards;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+
+    @keyframes box {
+        from{ width: 0;}
+    }
+    to { width: 200;}
+
+    .food {
+        font-size: 40px;
+        text-align: center;
+        font-style: normal;
+    }
+
+    .inter {
+        border: 5px dotted brown;
+        margin-left: 50px;
+        margin-right: 50px;
+        border-radius: 20px;
+
+    }
+    .appet{
+            margin-top: -70px;
+            margin-right: 100px;
+            display: flex;
+            flex-wrap: wrap;
+            
+    }
+    .yummy {
+        border: 2px solid brown;
+        border-radius: 30px;
+        padding: 50px;
+        display: inline block;
+        width: 200px;
+        margin: 50px;
+        background-color: rgb(238, 181, 76);
+    }
+
+    .main {
+
+    }
+    .taste {
+        border: 2px solid brown;
+        border-radius: 30px;
+        padding: 20px;
+        display: inline-block;
+        width: 300px;
+        margin: 20px;
+        background-color: rgb(148, 109, 36);
+
+    }
+    .image {
+        height: 350px;
+        width: 300px;
+        border-radius: 30px;
+
+    }
+    .local {
+        margin-top: 10px;
+    }
+    .dec {
+        border: 2px brown;
+        width: 600px;
+        height: 600px;
+        border-radius: 300px;
+        margin: 50px;
+        margin-left: 600px;
+        margin-top: -150px;
+        background: linear-gradient(to right, #d2691e, #ffff);
+        opacity: 0.2;
+        animation: slidebox 6s infinite alternate-reverse;
+    }
+
+    @keyframes slidebox {
+        from {
+            transform: skew(0deg);
+        }
+        to {
+            transform: skew(180deg);
+        }
+    }
+    .table {
+        border: 2px;
+        margin-top: -500px;
+        margin-left: 300px;
+    }
+    .but {
+        color: antiquewhite;
+        padding: 30px;  
+        border-radius: 10px; 
+        display: flex; 
+        justify-content: center;
+        margin-left: 600px;
+        margin-right: 600px;  
+    }
+    .but :link {
+        color: antiquewhite;
+    }
+    .butt {
+        color: #d2691e;
+        border-radius: 10px;
+        background-color: bisque;
+        padding: 5px;
+    }
+    .but :hover {
+        color: #d2691e;
+    }
+    .foot {
+    border: 2px brown;
+    padding: 10px;
+    margin-top: 10px;
+     background: linear-gradient(to right, #d2691e, #ffff);
+    width: 1320px;
+    }
